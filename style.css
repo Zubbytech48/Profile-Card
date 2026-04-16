@@ -1,0 +1,139 @@
+body {
+  font-family: Arial, sans-serif;
+  background: rgb(241, 237, 237);;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  /* background:black; */
+  color:white;
+}
+
+.profile-card {
+  background: white;
+  color: #fff;
+  width: 500px;
+  height:450px;
+  border-radius: 20px;
+  overflow: hidden;
+  padding-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.avatar-con {
+  width:500px;
+  height:350px;
+  background-image:url('images/file_0000000048dc71f4b823cd278061767a.png');
+  background-position:center;
+  background-size: cover;
+  object-fit: contain;
+  /* display: flex; */
+  justify-content: center;
+  /* border-radius: 15px; */
+}
+.fa-solid{
+  color:blue;
+}
+#fa-solid2{
+  color:rgb(102, 95, 95);
+}
+.fa-brands{
+  /* width:20px; */
+  /* height:20px; */
+  /* size: 20px; */
+  color:rgb(82, 82, 240);
+}
+/* .avatar{
+  width:300px;
+  height:300px;
+  border-radius:150px;
+} */
+
+.avatar img {
+  width: 120px;
+  height: 120px;
+  position:relative;
+  top:80px;
+  /* margin-left:130px; */
+  
+  /* object-fit: cover; */
+
+  border-radius: 50%;
+  border: 4px solid #fff;
+
+  /* 🔥 THIS PUSHES IMAGE UP */
+  margin-top: -65px;
+}
+.content{
+   width:300px;
+  height:280px;
+  /* background:yellow; */
+  margin-top:50px;
+  margin-left:20px;
+  
+}
+p{
+  color:rgb(102, 95, 95);
+ font-family: lato regular;
+  font-size:15px;
+}
+.hobbies{
+  width:100px;
+  height:50px;
+  margin-left:10px;
+  /* background:blue; */
+}
+.dislikes{
+  width:100px;
+  height:50px;
+  /* background:green; */
+  float: right;
+  position:relative;
+  top:-63px;
+}
+li{
+  /* font-family: google sans regular; */
+  font-family: lato regular;
+  font-size:14px;
+  color:rgb(83, 81, 81);
+  text-decoration: none;
+}
+
+.content h3{
+  font-family: lato bold;;
+  color:black;
+  margin: 0;
+}
+
+nav ul {
+  display: flex;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  color: #4ea1ff;
+  text-decoration: none;
+}
+
+nav a:focus {
+  outline: 2px solid #fff;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .profile-card {
+    flex-direction: column;
+    /* max-width: 700px; */
+  }
+
+  .avatar {
+    flex: 1;
+  }
+
+  /* .content {
+    flex: 2; 
+  }  */
+}

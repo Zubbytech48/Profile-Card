@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  </head>
+  <body>
+    
+    <article class="profile-card" data-testid="test-profile-card">
+      <div class="avatar-con">
+        <!-- <img src="images/file_0000000048dc71f4b823cd278061767a.png"> -->
+      <figure class="avatar">
+        <img
+          src="images/6exv9g.jpg"
+          alt="picture of user"
+          data-testid="test-user-avatar"
+        />
+      </figure>
+    </div>
+      <div class="content">
+        
+        <h3 data-testid="test-user-name">LizbethD <i class="fa-solid fa-circle-check" style="font-size: 12px;"></i></h3>
+        <!-- <i class="fa-solid fa-circle-check"></i> -->
+        <!-- <i class="fa-solid fa-check"></i> -->
+        <p>@ZubbyTech</p>
+        <p data-testid="test-user-bio">
+         Web developer with a strong focus on building clean, user-friendly, and responsive web applications. 
+        </p>
+
+        <p>
+         <i id="fa-solid2" class="fa-solid fa-clock time-icon"></i>
+          <span data-testid="test-user-time" id="time"></span>
+        </p>
+
+        <nav data-testid="test-user-social-links">
+          <ul>
+            <li>
+              <a
+                href="https://x.com/Ukamaka12345"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-twitter"
+              >
+             <i class="fa-brands fa-square-x-twitter fa-xl"></i>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/diara-nzubechukwu-6b5425260?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-linkedin"
+              >
+                <i class="fa-brands fa-linkedin fa-xl"></i>
+              </a>
+            </li>
+            
+            <li>
+              <a
+                href="https://github.com/Zubbytech48"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-github"
+              >
+                <i class="fa-brands fa-github fa-xl"></i>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <section class="hobbies">
+          <p>Hobbies</p>
+          <!-- <ul data-testid="test-user-hobbies"> -->
+           <li>Design</li>
+            <li>Photography</li>
+            <li>Traveling</li>
+          <!-- </ul> -->
+        </section>
+
+        <section class="dislikes">
+          <p>Dislikes</p>
+          <!-- <ul data-testid="test-user-dislikes"> -->
+            <li>Clutter</li>
+            <li>Slow websites</li>
+            <li>Poor design</li>
+          <!-- </ul> -->
+        </section>
+      </div>
+    </article>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
